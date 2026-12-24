@@ -1,0 +1,3 @@
+bank_name,scheme_name,effective_date,tenure_label,min_days,max_days,customer_category,annual_rate_pct,deposit_tier,is_callable,notes
+Demo Bank,Simulated Retail FD,2025-01-01,1 Year to less than 2 years,365,729,General Public,6.5,Below Rs. 3 crore,True,Simulated demo rate
+Demo Bank,Simulated Retail FD,2025-01-01,1 Year to less than 2 years,365,729,Senior Citizen,7.0,Below Rs. 3 crore,True,Simulated demo rate

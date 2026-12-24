@@ -1,0 +1,25 @@
+bank_name,scheme_name,effective_date,tenure_label,min_days,max_days,customer_category,annual_rate_pct,deposit_tier,is_callable,notes
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,7 days to 45 days,7,45,General Public,3.05,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,7 days to 45 days,7,45,Senior Citizen,3.55,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,46 days to 90 days,46,90,General Public,5.0,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,46 days to 90 days,46,90,Senior Citizen,5.5,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,91 days to 179 days,91,179,General Public,5.2,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,91 days to 179 days,91,179,Senior Citizen,5.7,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,180 days to 210 days,180,210,General Public,5.65,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,180 days to 210 days,180,210,Senior Citizen,6.15,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,211 days to less than 1 year,211,364,General Public,5.9,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,211 days to less than 1 year,211,364,Senior Citizen,6.4,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,1 Year to less than 2 years,365,729,General Public,6.5,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,1 Year to less than 2 years,365,729,Senior Citizen,7.0,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,2 years to less than 3 years,730,1094,General Public,6.65,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,2 years to less than 3 years,730,1094,Senior Citizen,7.15,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,3 years to less than 5 years,1095,1824,General Public,6.3,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,3 years to less than 5 years,1095,1824,Senior Citizen,6.8,Below Rs. 3 crore,True,
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,5 years and up to 10 years,1825,3650,General Public,6.05,Below Rs. 3 crore,True,Senior citizen rate includes 50 bps SBI We-care premium
+State Bank of India (SBI),Retail Domestic Term Deposit,2026-12-15,5 years and up to 10 years,1825,3650,Senior Citizen,7.05,Below Rs. 3 crore,True,Senior citizen rate includes 50 bps SBI We-care premium
+State Bank of India (SBI),Amrit Vrishti,2026-12-15,Amrit Vrishti (444 days),444,444,General Public,6.6,Below Rs. 3 crore,True,Revised w.e.f. 15-Dec-2026; senior citizen additional benefits apply
+State Bank of India (SBI),Sapta Nidhi-777,2026-12-15,Sapta Nidhi-777 (777 days),777,777,General Public,6.75,Below Rs. 3 crore,True,Introduced w.e.f. 15-Dec-2026; senior citizen additional benefits apply
+State Bank of India (SBI),Non-Callable Term Deposit - Retail,2026-12-15,1 Year (Non-Callable),365,365,General Public,6.65,"Rs. 1,00,01,000 to < Rs. 3,00,00,000",False,0.15% / 0.20% above Card Rate
+State Bank of India (SBI),Non-Callable Term Deposit - Retail,2026-12-15,1 Year (Non-Callable),365,365,Senior Citizen,7.15,"Rs. 1,00,01,000 to < Rs. 3,00,00,000",False,0.15% / 0.20% above Card Rate
+State Bank of India (SBI),Non-Callable Term Deposit - Retail,2026-12-15,2 Years (Non-Callable),730,730,General Public,6.85,"Rs. 1,00,01,000 to < Rs. 3,00,00,000",False,0.15% / 0.20% above Card Rate
+State Bank of India (SBI),Non-Callable Term Deposit - Retail,2026-12-15,2 Years (Non-Callable),730,730,Senior Citizen,7.35,"Rs. 1,00,01,000 to < Rs. 3,00,00,000",False,0.15% / 0.20% above Card Rate

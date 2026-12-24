@@ -1,0 +1,12 @@
+country_code,country_name,year,inflation_pct,frequency,indicator_code,indicator_name
+IND,India (Demo),2015,5.79,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2016,6.67,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2017,5.03,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2018,4.43,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2019,4.95,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2020,5.47,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2021,5.39,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2022,4.01,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2023,5.3,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2024,5.45,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)
+IND,India (Demo),2025,7.97,annual,DEMO.CPI,Simulated Demo Annual Inflation (%)

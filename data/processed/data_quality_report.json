@@ -1,0 +1,96 @@
+[
+  {
+    "dataset_key": "rbi_gold_silver",
+    "original_row_count": 49,
+    "cleaned_row_count": 49,
+    "duplicate_count": 0,
+    "missing_values": 0,
+    "invalid_dates": 0,
+    "invalid_prices": 0,
+    "unrecognized_units": [],
+    "date_start": "2022-04-30",
+    "date_end": "2026-04-30",
+    "missing_months_count": 0,
+    "missing_months": [],
+    "warnings": [
+      "Prices are RBI monthly averages (not month-end closing prices); volatility and drawdowns may appear smoother than daily/month-end series."
+    ]
+  },
+  {
+    "dataset_key": "nifty50_price_index",
+    "original_row_count": 248,
+    "cleaned_row_count": 248,
+    "duplicate_count": 0,
+    "missing_values": 0,
+    "invalid_dates": 0,
+    "invalid_prices": 0,
+    "unrecognized_units": [],
+    "date_start": "2025-12-22",
+    "date_end": "2026-12-22",
+    "missing_months_count": 0,
+    "missing_months": [],
+    "warnings": [
+      "Supplied Nifty 50 file contains Price Index values only (dividends are excluded; NOT a Total Return Index).",
+      "Daily coverage spans 2025-12-22 to 2026-12-22 (13 monthly observations)."
+    ]
+  },
+  {
+    "dataset_key": "india_inflation",
+    "original_row_count": 66,
+    "cleaned_row_count": 66,
+    "duplicate_count": 0,
+    "missing_values": 0,
+    "invalid_dates": 0,
+    "invalid_prices": 0,
+    "unrecognized_units": [],
+    "date_start": "1960-12-31",
+    "date_end": "2025-12-31",
+    "missing_months_count": 715,
+    "missing_months": [
+      "1961-01",
+      "1961-02",
+      "1961-03",
+      "1961-04",
+      "1961-05",
+      "1961-06",
+      "1961-07",
+      "1961-08",
+      "1961-09",
+      "1961-10",
+      "1961-11",
+      "1962-01",
+      "1962-02",
+      "1962-03",
+      "1962-04",
+      "1962-05",
+      "1962-06",
+      "1962-07",
+      "1962-08",
+      "1962-09",
+      "1962-10",
+      "1962-11",
+      "1963-01",
+      "1963-02"
+    ],
+    "warnings": [
+      "Annual frequency preserved (1960\u20132025). Monthly inflation assumptions use explicit geometric conversion (1 + r)^(1/12) - 1 rather than claiming measured monthly CPI."
+    ]
+  },
+  {
+    "dataset_key": "sbi_fd_rates",
+    "original_row_count": 24,
+    "cleaned_row_count": 24,
+    "duplicate_count": 0,
+    "missing_values": 0,
+    "invalid_dates": 0,
+    "invalid_prices": 0,
+    "unrecognized_units": [],
+    "date_start": "2026-12-15",
+    "date_end": "2026-12-15",
+    "missing_months_count": 0,
+    "missing_months": [],
+    "warnings": [
+      "Dated offer effective 2026-12-15. Not applied retroactively to historical periods."
+    ]
+  }
+]

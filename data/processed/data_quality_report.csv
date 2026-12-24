@@ -1,0 +1,5 @@
+dataset_key,original_row_count,cleaned_row_count,duplicate_count,missing_values,invalid_dates,invalid_prices,date_start,date_end,missing_months_count,warnings
+rbi_gold_silver,49,49,0,0,0,0,2022-04-30,2026-04-30,0,Prices are RBI monthly averages (not month-end closing prices); volatility and drawdowns may appear smoother than daily/month-end series.
+nifty50_price_index,248,248,0,0,0,0,2025-12-22,2026-12-22,0,Supplied Nifty 50 file contains Price Index values only (dividends are excluded; NOT a Total Return Index). | Daily coverage spans 2025-12-22 to 2026-12-22 (13 monthly observations).
+india_inflation,66,66,0,0,0,0,1960-12-31,2025-12-31,715,Annual frequency preserved (1960–2025). Monthly inflation assumptions use explicit geometric conversion (1 + r)^(1/12) - 1 rather than claiming measured monthly CPI.
+sbi_fd_rates,24,24,0,0,0,0,2026-12-15,2026-12-15,0,Dated offer effective 2026-12-15. Not applied retroactively to historical periods.
