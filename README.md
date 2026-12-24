@@ -1,5 +1,7 @@
 # GoalGuard AI — Financial Goal & Investment Analytics Platform
+## Live Website
 
+[🚀 Launch GoalGuard AI](https://goalguard-ai.streamlit.app/)
 GoalGuard AI is a local-first, open-source Python and Streamlit financial analytics platform designed to analyze real historical Indian market datasets (RBI Gold & Silver, NSE Nifty 50, World Bank India CPI Inflation, and SBI Retail Fixed Deposit rates), model financial goals, backtest portfolios, and run reproducible Monte Carlo block-bootstrap simulations.
 
 > **Educational Disclaimer:** GoalGuard AI is an educational research and simulation tool. It does not provide licensed financial advice, personalized buy/sell recommendations, or guaranteed investment returns.
